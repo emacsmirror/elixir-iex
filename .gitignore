@@ -1,0 +1,15 @@
+# Eask
+.eask/
+dist/
+
+# Byte-compiled Elisp
+*.elc
+
+# Emacs backup/auto-save
+*~
+\#*\#
+.\#*
+
+# OS
+.DS_Store
+Thumbs.db
